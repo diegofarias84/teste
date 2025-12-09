@@ -1,0 +1,22 @@
+{
+    "name": "car-marketplace-app",
+    "version": "1.0.0",
+    "description": "Smart Contracts and Frontend for Car Marketplace",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "install-frontend": "cd frontend && npm install",
+        "build-frontend": "cd frontend && npm run build",
+        "build": "npm run install-frontend && npm run build-frontend",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.21.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
